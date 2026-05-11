@@ -1,0 +1,2 @@
+"""GitHub repository resource module."""
+
